@@ -1877,6 +1877,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "craft-nest"
+version = "0.1.0"
+source = "git+https://github.com/storytold/craft-libs?rev=4afb46cd607137c5d2959cc8031ae312a9b84343#4afb46cd607137c5d2959cc8031ae312a9b84343"
+dependencies = [
+ "kurbo 0.13.1",
+ "tiny-skia 0.12.0",
+]
+
+[[package]]
 name = "craft-nightly"
 version = "0.1.0"
 source = "git+https://github.com/storytold/craft-libs?rev=bccf5694d9164ba1044ff5f12438bc65e8398f14#bccf5694d9164ba1044ff5f12438bc65e8398f14"
@@ -8936,6 +8945,7 @@ dependencies = [
  "craft-font-store",
  "craft-image-codecs",
  "craft-jxl",
+ "craft-nest",
  "craft-proof",
  "craft-stream-codecs",
  "craft-xml",
